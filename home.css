@@ -1,0 +1,170 @@
+#nav{
+    height: 100px;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    
+    
+}
+#one
+{
+    height: 60px;
+    width: 500px; 
+    display: flex;
+    margin-left: 500px;
+    padding-top: 15px;
+    justify-content: center;
+    gap: 70px;
+    
+   
+}
+header{
+    height: 60px;
+    width: 100%;
+    position: fixed;
+    top: 0px;
+    background-color: white;
+}
+#one a
+{
+    height: 28px;
+    width: 65px;
+    text-decoration: none;
+    background-color: black;
+    font-size: large;
+    color: aliceblue;
+    text-align: center;
+    padding-top: 5px;
+  
+
+}
+#one a:hover{
+    background-color: orange;
+}
+
+
+
+#ione{
+    height: 50px;
+    width:30%;
+    object-fit: cover;
+    margin-left: 10px;
+
+}
+
+section {
+  height: 100vh;
+  padding: 100px 20px;
+  font-size: 2rem;
+  background: #f0f0f0;
+  border-bottom: 1px solid #ccc;
+}
+.welcome-section {
+  background: linear-gradient(to right, #7dd3fc, #38bdf8); 
+  padding: 60px 20px;
+  color: #fff;
+  text-align: center;
+  
+}
+
+.welcome-box {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.welcome-box h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: darkblue;
+  
+}
+
+.welcome-box p {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.about-section {
+  background: #f0f9ff; 
+  padding: 60px 20px;
+  text-align: center;
+  color: #0f172a;
+}
+
+.about-box {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.about-box h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #0ea5e9; 
+}
+
+.about-box p {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.projects-section {
+  background: linear-gradient(to right, #bae6fd, #7dd3fc); 
+  padding: 60px 20px;
+  text-align: center;
+  color: #0f172a;
+}
+
+.projects-box {
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.projects-box h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #0369a1;
+}
+
+.projects-box p {
+  font-size: 1.1rem;
+  font-weight: 400;
+}
+.contact-section {
+  background: #e0f2fe; 
+  padding: 60px 20px;
+  color: #0f172a;
+  text-align: center;
+}
+
+.contact-box {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.contact-box h1 {
+  font-size: 2.5rem;
+  color: #0ea5e9; 
+  margin-bottom: 20px;
+}
+
+.contact-box p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.contact-details {
+  margin: 25px 0;
+  line-height: 1.6;
+}
+
+.footer-credit {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+
+
+
